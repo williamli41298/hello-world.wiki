@@ -1,9 +1,11 @@
 
 
-No one likes being in our public schools. 
+No one enjoys being at J.H Rose High. 
 
-Some find them boring, bland, and a waste of time. 
+We all know how incredibly horrible the administrators are here.
 
-However, that's the damn truth. 
+I could honestly agree because I went here.
 
-Our schools have lied about their funds, and greatly exaggerated about how good their schools are. 
+The education we receive here is incredibly useless and garbage. 
+
+No matter how much we study and how much we work hard, we have been brainwashed by the scumbags that have talked a career long of lies. 
