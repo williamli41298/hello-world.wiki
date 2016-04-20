@@ -1,4 +1,4 @@
-Welcome to the hello-world wiki!
+
 
 No one likes being in our public schools. 
 
